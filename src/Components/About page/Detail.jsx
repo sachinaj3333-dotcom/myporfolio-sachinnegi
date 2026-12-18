@@ -15,13 +15,6 @@ import Aos from 'aos';
 
 const Detail = () => {
 
-    useEffect(() => {
-        Aos.init({
-            duration: 1100,
-            once: true,
-        });
-    }, []);
-
     return (
         <>
             <section className='pb-4' style={{ backgroundColor: "#F5F5FE" }}>
@@ -50,7 +43,7 @@ const Detail = () => {
                         </div>
                     </div>
                     <div className="row mt-3">
-                        <div className="col-12 col-lg-5 col-md-5 mt-2">
+                        <div className="col-12 col-lg-5 mt-2">
                             <div className={`${Styles.practical_experience} bg-white px-4 pt-4 pb-2 overflow-auto`}>
                                 <h5 className={`${Styles.heading} sticky-top bg-white w-75 rounded`} data-aos="fade-down"> <span className={`${Styles.icon} me-2`}><i className="bi bi-briefcase"></i></span>Practical Experience</h5>
                                 <div className={`${Styles.point} d-flex mt-4 mb-3`}><div style={{ color: "#522CFD" }} className='me-2 ' data-aos="fade-right"><i className="bi bi-check-circle-fill"></i></div><div data-aos="fade-left">Built 3+ personal and academic projects</div></div>
@@ -61,7 +54,7 @@ const Detail = () => {
                                 <div className={`${Styles.point} d-flex mb-3`}><div style={{ color: "#522CFD" }} className='me-2' data-aos="fade-right"><i className="bi bi-check-circle-fill"></i></div><div data-aos="fade-left">Developed reusable React components to improve code maintainability and scalability.</div></div>
                             </div>
                         </div>
-                        <div className="col-lg-7 col-md-7 col-12 mt-2">
+                        <div className="col-lg-7 col-12 mt-2">
                             <div className={`${Styles.about_me} bg-white px-4 pt-4 pb-4`}>
                                 <h5 className={`${Styles.heading}`} data-aos="fade-down"> <span className={`${Styles.icon} me-2`}><i className="bi bi-lightning-charge-fill"></i></span>What I Do</h5>
                                 <div className="row">
@@ -123,18 +116,18 @@ const Detail = () => {
                     </div>
                     <div className={`${Styles.technologies} mt-4 px-4 pt-4`}>
                         <h5 className={`${Styles.heading}`} data-aos="fade-down"> <span className={`${Styles.icon} me-2`}><i className="bi bi-stack"></i></span>Technologies & Tools</h5>
-                        <div className="d-inline-block pt-4 pb-3 ps-4">
-                            <img src={react} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in" />
-                            <img src={node} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in" />
-                            <img src={express} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in" />
-                            <img src={mongodb} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in" />
-                            <img src={html} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in" />
-                            <img src={js} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in" />
-                            <img src={css} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in" />
-                            <img src={bootstrap} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in" />
-                            <img src={git} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in" />
-                            <img src={vscode} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in" />
-                            <img src={postman} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in" />
+                        <div className="d-inline-block pt-4 pb-3 ps-4 text-center">
+                            <img src={react} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in-up" />
+                            <img src={node} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in-up" />
+                            <img src={express} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in-up" />
+                            <img src={mongodb} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in-up" />
+                            <img src={html} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in-up" />
+                            <img src={js} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in-up" />
+                            <img src={css} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in-up" />
+                            <img src={bootstrap} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in-up" />
+                            <img src={git} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in-up" />
+                            <img src={vscode} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in-up" />
+                            <img src={postman} alt="image" className={`${Styles.techicon}`} data-aos="zoom-in-up" />
                         </div>
                     </div>
                     <div className={`mt-4 px-4 pt-4 ${Styles.technologies}`}>

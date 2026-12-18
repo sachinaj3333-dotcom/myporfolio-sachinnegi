@@ -9,13 +9,6 @@ import Aos from 'aos';
 
 const Aboutherosection = () => {
 
-    useEffect(() => {
-        Aos.init({
-            duration: 1100,
-            once: true,
-        });
-    }, []);
-
 
     return (
         <>

@@ -11,12 +11,6 @@ import Aos from 'aos';
 
 const Bottomsection = () => {
 
-    useEffect(() => {
-            Aos.init({
-                duration: 1100,
-                once: true,
-            });
-        }, []);
 
     return (
         <>
@@ -27,20 +21,20 @@ const Bottomsection = () => {
                             <div className={`card ${Styles.skillcard} p-3`} style={{ backgroundColor: "#FAFAFE" }}>
                                 <p className={`${Styles.title}`}><span className={`${Styles.titleicon} me-2`}><i className="bi bi-stars"></i></span> Skills & Technologies</p>
                                 <div className='d-inline-block'>
-                                    <img src={html} alt="image" data-aos="zoom-in"  className={`${Styles.skillicon} me-4 ms-4`} />
-                                    <img src={css} alt="image" data-aos="zoom-in"  className={`${Styles.skillicon} me-4`} />
-                                    <img src={js} alt="image" data-aos="zoom-in" className={`${Styles.skillicon} me-4`} />
-                                    <img src={react} alt="image" data-aos="zoom-in" className={`${Styles.skillicon} me-4`} />
-                                    <img src={bootstrap} alt="image" data-aos="zoom-in" className={`${Styles.skillicon} me-4`} />
-                                    <img src={git} alt="image" data-aos="zoom-in" className={`${Styles.skillicon} me-4`} />
-                                    <img src={nodejs} alt="image" data-aos="zoom-in" className={`${Styles.skillicon}`} />
+                                    <img src={html} alt="image" data-aos="zoom-in-up"  className={`${Styles.skillicon} me-4 ms-4`} />
+                                    <img src={css} alt="image" data-aos="zoom-in-up"  className={`${Styles.skillicon} me-4`} />
+                                    <img src={js} alt="image" data-aos="zoom-in-up" className={`${Styles.skillicon} me-4`} />
+                                    <img src={react} alt="image" data-aos="zoom-in-up" className={`${Styles.skillicon} me-4`} />
+                                    <img src={bootstrap} alt="image" data-aos="zoom-in-up" className={`${Styles.skillicon} me-4`} />
+                                    <img src={git} alt="image" data-aos="zoom-in-up" className={`${Styles.skillicon} me-4`} />
+                                    <img src={nodejs} alt="image" data-aos="zoom-in-up" className={`${Styles.skillicon}`} />
                                 </div>
                             </div>
                         </div>
                         <div className="col-lg-5 col-12 mt-4">
                             <div className={`card ${Styles.skillcard} p-3 text-center d-flex justify-content-center`} style={{ backgroundColor: "#FAFAFE" }}>
-                                <p className={`${Styles.quote} mb-3 mt-5`}><span className={`${Styles.quotation}`}><i className="bi bi-quote"></i></span>The best way to predict the future is to build it.</p>
-                                <div className={`signature`}>
+                                <p className={`${Styles.quote} mb-3 mt-5`} data-aos="zoom-in-up"><span className={`${Styles.quotation}`}><i className="bi bi-quote"></i></span>The best way to predict the future is to build it.</p>
+                                <div className={`signature`} data-aos="zoom-in-up">
                                     <svg width="250" data-aos="flip-right" height="50" viewBox="0 0 250 60" className={`${Styles.svg}`}>
                                         <path
                                             d="M10 25 Q30 25 20 30 T90 18 T130 22 T170 18 T240 20"

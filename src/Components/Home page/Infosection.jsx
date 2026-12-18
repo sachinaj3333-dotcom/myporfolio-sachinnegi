@@ -9,13 +9,6 @@ import Aos from 'aos';
 
 const Infosection = () => {
 
-    useEffect(() => {
-            Aos.init({
-                duration: 1100,
-                once: true,
-            });
-        }, []);
-
     return (
         <>
             <section style={{ backgroundColor: "#F5F5FE" }}>
@@ -27,7 +20,7 @@ const Infosection = () => {
                                 <div className="row">
                                     <div className="col-lg-3 col-6 mb-2">
 
-                                        <div className={`${Styles.visit_card}`} data-aos="flip-left">
+                                        <div className={`${Styles.visit_card}`} data-aos="zoom-in-up">
                                             <p>
                                                 <span className={`${Styles.web_dev_icon}`}><i className="bi bi-code-slash"></i></span>
                                             </p>
@@ -36,7 +29,7 @@ const Infosection = () => {
                                         </div>
                                     </div>
                                     <div className="col-lg-3 col-6">
-                                        <div className={`${Styles.visit_card}`} data-aos="flip-left">
+                                        <div className={`${Styles.visit_card}`} data-aos="zoom-in-up">
                                             <p>
                                                 <span className={`${Styles.back_dev_icon}`}><i className="bi bi-database"></i></span>
                                             </p>
@@ -45,7 +38,7 @@ const Infosection = () => {
                                         </div>
                                     </div>
                                     <div className="col-lg-3 col-6">
-                                        <div className={`${Styles.visit_card}`} data-aos="flip-left">
+                                        <div className={`${Styles.visit_card}`} data-aos="zoom-in-up">
                                             <p>
                                                 <span className={`${Styles.puzzle_icon}`}><i className="bi bi-puzzle-fill"></i></span>
                                             </p>
@@ -54,7 +47,7 @@ const Infosection = () => {
                                         </div>
                                     </div>
                                     <div className="col-lg-3 col-6">
-                                        <div className={`${Styles.visit_card}`} data-aos="flip-left">
+                                        <div className={`${Styles.visit_card}`} data-aos="zoom-in-up">
                                             <p>
                                                 <span className={`${Styles.continuous_icon}`}><i className="bi bi-rocket-takeoff-fill"></i></span>
                                             </p>
@@ -69,7 +62,7 @@ const Infosection = () => {
                                 </div>
                                 <div className="row mt-4 d-flex justify-content-center">
                                     <div className="col-lg-4 col-12 col-md-8 col-sm-10 mb-2">
-                                        <div className={`card ${Styles.projectcard} `} data-aos="flip-right">
+                                        <div className={`card ${Styles.projectcard} `} data-aos="zoom-in-up">
                                             <img src={snapbug} alt="image" width={"100%"} style={{ borderRadius: "10px" }} height={150} />
                                             <Link to={"#"}>
                                                 <span className={`${Styles.linkicon}`}><i className="bi bi-box-arrow-up-right"></i></span>
@@ -82,7 +75,7 @@ const Infosection = () => {
                                         </div>
                                     </div>
                                     <div className="col-lg-4 col-12 col-md-8 col-sm-10 mb-2">
-                                        <div className={`card ${Styles.projectcard} `} data-aos="flip-right">
+                                        <div className={`card ${Styles.projectcard} `} data-aos="zoom-in-up">
                                             <img src={foodstation} alt="image" width={"100%"} style={{ borderRadius: "10px" }} height={150} />
                                             <Link to={"#"}>
                                                 <span className={`${Styles.linkicon}`}><i className="bi bi-box-arrow-up-right"></i></span>
@@ -95,7 +88,7 @@ const Infosection = () => {
                                         </div>
                                     </div>
                                     <div className="col-lg-4 col-12 col-md-8 col-sm-10">
-                                        <div className={`card ${Styles.projectcard} `} data-aos="flip-right">
+                                        <div className={`card ${Styles.projectcard} `} data-aos="zoom-in-up">
                                             <img src={pixelcart} alt="image" width={"100%"} style={{ borderRadius: "10px" }} height={150} />
                                             <Link to={"#"}>
                                                 <span className={`${Styles.linkicon}`}><i className="bi bi-box-arrow-up-right"></i></span>
@@ -117,8 +110,8 @@ const Infosection = () => {
                                 <div className='text-center mt-2 mb-2'>
                                     <img src={me} data-aos="flip-left" alt="image" className={`${Styles.myimage}`} />
                                 </div>
-                                <p className={`${Styles.currentinfo} mt-4`}>BCA (Fresher)</p>
-                                <p className={`${Styles.intro} text-muted mb-4`}>I'm an enthusiastic learner with a passion for coding and creating meaningful digital experiences.</p>
+                                <p className={`${Styles.currentinfo} mt-4`} data-aos="fade-right">BCA (Fresher)</p>
+                                <p className={`${Styles.intro} text-muted mb-4`} data-aos="fade-left">I'm an enthusiastic learner with a passion for coding and creating meaningful digital experiences.</p>
                                 <p className={`${Styles.introdescription} mb-4`}><span className={`${Styles.introicon} me-2`}><i className="bi bi-geo-alt" data-aos="fade-right" ></i></span><span data-aos="fade-left" className='d-inline-flex'>India</span></p>
                                 <p className={`${Styles.introdescription} mb-4`}><span className={`${Styles.introicon} me-2`}><i className="bi bi-envelope" data-aos="fade-right"></i></span><span className="d-inline-flex" data-aos="fade-left">sachinaj3333@gmail.com</span></p>
                                 <p className={`${Styles.introdescription} mb-4`}><span className={`${Styles.introicon} me-2`}><i className="bi bi-telephone" data-aos="fade-right"></i></span><span className="d-inline-flex" data-aos="fade-left">+91 9012016124</span></p>
