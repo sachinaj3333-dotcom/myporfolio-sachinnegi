@@ -8,13 +8,6 @@ import Aos from 'aos';
 
 const HeroSection = () => {
 
-    useEffect(() => {
-            Aos.init({
-                duration: 1100,
-                once: true,
-            });
-        }, []);
-
 
     return (
         <>
@@ -29,7 +22,7 @@ const HeroSection = () => {
                             <p className={`${Styles.intro_description} mb-4`} data-aos="fade-left">Passionate about building modern, responsive and <br /> user-friendly web applications.</p>
                             <Link to={"#"} ><button data-aos="fade-right" className={`${Styles.view_project_btn} me-3`}>View My Work <i className={`bi bi-arrow-right ms-1 ${Styles.arrow_icon}`}></i></button></Link>
                             <Link to={"#"}><button data-aos="fade-left" className={`${Styles.download_cv_btn} mt-2`}>Download CV <i className="bi bi-download ms-1"></i></button></Link>
-                            <div className='mt-4  mb-2 d-flex align-items-center'><span className={`${Styles.find_me}`}>Find me on</span><Link to={"#"} data-aos="flip-left" className={`text-black  ms-4`}><span className={`${Styles.social_icons}`}><i className="bi bi-linkedin"></i></span></Link><Link to={"#"} data-aos="flip-left" className='text-black ms-3' ><span className={`${Styles.social_icons} `}><i className="bi bi-github"></i></span></Link><Link to={"#"} data-aos="flip-left" className='text-black ms-3' ><span className={`${Styles.social_icons}`}><i className="bi bi-threads"></i></span></Link><Link data-aos="flip-left" to={"#"} className='ms-3 text-black' ><span className={`${Styles.social_icons}`}><i className="bi bi-envelope-at-fill"></i></span></Link> </div>
+                            <div className='mt-4  mb-2 d-flex align-items-center'><span className={`${Styles.find_me}`}>Find me on</span><Link to={"#"} data-aos="zoom-in-left" className={`text-black  ms-4`}><span className={`${Styles.social_icons}`}><i className="bi bi-linkedin"></i></span></Link><Link to={"#"} data-aos="zoom-in-left" className='text-black ms-3' ><span className={`${Styles.social_icons} `}><i className="bi bi-github"></i></span></Link><Link to={"#"} data-aos="zoom-in-left" className='text-black ms-3' ><span className={`${Styles.social_icons}`}><i className="bi bi-threads"></i></span></Link><Link data-aos="zoom-in-left" to={"#"} className='ms-3 text-black' ><span className={`${Styles.social_icons}`}><i className="bi bi-envelope-at-fill"></i></span></Link> </div>
                         </div>
                         <div className="col-lg-7 col-md-6 col-sm-12 col-12 overflow-hidden p-0" style={{ height: "70vh" }}>
                             <img src={heroimage} alt="image" className={`${Styles.heroimage}`} data-aos="zoom-in" />
